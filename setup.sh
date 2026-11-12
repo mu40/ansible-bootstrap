@@ -7,7 +7,7 @@ cd "$(dirname "$0")"
 venv_dir='.venv'
 
 
-# Virtual environment. Rebuild if broken, for example after a Python upgrade.
+# Virtual environment.
 if ! "$venv_dir/bin/python" -c 'import pip' 2>/dev/null; then
     python3 -m venv --clear "$venv_dir"
     "$venv_dir/bin/python" -m pip install -U pip
