@@ -43,3 +43,26 @@ Assuming your GitHub username is `otto`, authorize root login via SSH with your 
 ```sh
 curl -fL https://bootstrap.malte.cz | sh -s -- otto
 ```
+
+## Linting
+
+First install [prek](https://github.com/j178/prek), then enable pre-commit hooks with:
+
+```sh
+prek install
+```
+
+Run all linters on all files:
+
+```sh
+prek run -a
+```
+
+Run a single linter on staged files:
+
+```sh
+prek run typos
+prek run pymarkdown
+prek run yamllint
+prek run shellcheck
+```
