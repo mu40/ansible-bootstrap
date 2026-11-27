@@ -23,7 +23,7 @@ jobs:
         - /sys/fs/cgroup
     steps:
       - name: Check-out repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Install OpenRC
         run: apk add openrc
       - name: Start OpenRC
@@ -38,7 +38,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check-out repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Run script
         uses: vmactions/openbsd-vm@v1
         with:
@@ -52,7 +52,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check-out repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Remove Android components
         run: sed -i '/termux-wake-lock/d' bootstrap
       - name: Run script
@@ -67,7 +67,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check-out repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Create Dockerfile
         run: |
           echo '
